@@ -117,7 +117,8 @@ Perform the following operations on the `studentDB.students` collection:
 - Update a student's age using `$set`.
 - Delete one student record.
 ## OUTPUT
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/a9d23b1d-c6eb-4f15-9598-5726c7241af6" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/3ce90a26-92e3-443e-a652-cdb53b7e77ad" />
+
 
 
 ### Experiment 9: REST API using Express.js and MongoDB
